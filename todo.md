@@ -1,0 +1,5 @@
+categoty {
+    name,
+    slug,
+    logo
+}
